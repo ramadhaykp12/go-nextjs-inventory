@@ -1,0 +1,21 @@
+# Mengabaikan file env
+.env
+.env.local
+
+# Mengabaikan folder node_modules
+node_modules/
+
+# Mengabaikan hasil build
+dist/
+build/
+.next/
+*.exe
+
+# Mengabaikan folder IDE
+.vscode/
+.idea/
+
+setup_project.sh
+
+# Mengabaikan file binary Go
+main
